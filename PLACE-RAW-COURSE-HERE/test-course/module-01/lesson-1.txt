@@ -1,0 +1,51 @@
+[00:00:00] Speaker 1: Alright, um, welcome everyone to today's session on email funnels. So, like, we're going to be covering a lot of ground today, basically.
+
+[00:00:15] Speaker 1: You know, the first thing we need to talk about is what an email funnel actually is, right? So basically, uh, an email funnel is a sequence of automated emails that guide a subscriber from first contact to, you know, becoming a paying customer.
+
+[00:00:45] Speaker 2: That's a great point. And I think what a lot of people miss, um, is that the funnel isn't just about selling. It's about building trust.
+
+[00:01:00] Speaker 1: Exactly. So, uh, let me walk you through the four stages. The first stage is what we call the Awareness Stage. This is where, like, someone first finds out about your product or service. They might have seen an ad, or a friend referred them, or they found you through organic search.
+
+[00:01:30] Speaker 1: Right, so in the Awareness Stage, you basically want your emails to do three things. First, introduce yourself and your brand — who you are, what you stand for. Second, provide immediate value — a free resource, a checklist, something that makes them say "wow, I'm glad I signed up." Third, set expectations — tell them what to expect from your emails going forward.
+
+[00:02:00] Speaker 2: You know what I find really effective? Personalization in the subject line. Even just using someone's first name can increase open rates by, uh, I think it was like 26% in some studies.
+
+[00:02:20] Speaker 1: Right, right. So the second stage is the Consideration Stage. This is where the subscriber knows who you are and they're evaluating whether your solution is the right fit for them. So your emails here should basically be doing the heavy lifting of demonstrating value.
+
+[00:02:50] Speaker 1: In the Consideration Stage, you want to share case studies — real stories of real customers who've solved the exact problem your subscriber is facing. Um, you also want to address objections head on. What are the most common reasons people don't buy? Answer those in your emails before they even ask.
+
+[00:03:20] Speaker 2: And comparison content works really well here too. Like, here's how we're different from the alternatives. It doesn't have to be combative, just factual.
+
+[00:03:35] Speaker 1: Absolutely. So the third stage is the Decision Stage. This is where, uh, the subscriber is ready to buy — they just need the right nudge. Your emails here should have a clear, single call to action. Don't make them choose between five things. Just one thing.
+
+[00:04:00] Speaker 1: Scarcity and urgency work well at the Decision Stage, but only if they're genuine. Like, a fake countdown timer that resets every time someone visits the page? People see through that immediately and it destroys trust.
+
+[00:04:25] Speaker 2: Yeah, authenticity is huge. If you say there are only 10 spots left in your coaching program, there better actually be only 10 spots left.
+
+[00:04:40] Speaker 1: The fourth stage is the Retention Stage. This is something a lot of marketers overlook. You've made the sale — now what? How do you keep that customer engaged, turn them into a repeat buyer, and get referrals?
+
+[00:05:00] Speaker 1: In the Retention Stage, you want to do things like: onboarding sequences to help them get quick wins with your product; check-in emails at 30, 60, 90 days; exclusive member-only content or offers; and, you know, asking for feedback and actually acting on it.
+
+[00:05:30] Speaker 2: The feedback loop is huge. Your best customers are basically your product development team if you engage them correctly.
+
+[00:05:45] Speaker 1: Exactly. So let's talk about the technical side. What email platform should you use? Um, I get this question a lot. Honestly, the platform matters less than the strategy, but some common ones are ConvertKit, ActiveCampaign, Mailchimp, Klaviyo for e-commerce.
+
+[00:06:10] Speaker 1: Now, the key metrics you need to track. Open rate — industry average is around 20-25% depending on your niche. Click-through rate — typically 2-5%. Conversion rate — how many people who click actually buy. And, uh, unsubscribe rate — if this goes above 0.5% per email you have a content mismatch problem.
+
+[00:06:45] Speaker 2: What about deliverability? Like, it doesn't matter how good your emails are if they end up in the spam folder.
+
+[00:07:00] Speaker 1: Great point. Deliverability is foundational. The basics are: use a custom domain, not gmail.com; set up SPF, DKIM, and DMARC records; maintain a clean list by removing inactive subscribers regularly; and avoid spam trigger words in subject lines.
+
+[00:07:30] Speaker 1: So let me give you a practical example. Say you run an online course about photography. Your welcome sequence might look like this: Email 1 (Day 0) — welcome, here's your free lighting guide PDF. Email 2 (Day 2) — the biggest mistake beginners make with their camera settings. Email 3 (Day 4) — how Sarah went from blurry snapshots to selling prints in 3 months. Email 4 (Day 6) — the gear you actually need versus what you think you need. Email 5 (Day 8) — enrollment is open for the full Masterclass, here's what's inside.
+
+[00:08:20] Speaker 2: That's a really clean sequence. Each email has a purpose.
+
+[00:08:30] Speaker 1: Exactly. Every email should answer the question: why am I sending this today? If you can't answer that, don't send it. Basically, your subscribers' attention is your most valuable resource — treat it that way.
+
+[00:08:50] Speaker 1: Alright, um, let's wrap up. The key takeaways from today: email funnels have four stages — Awareness, Consideration, Decision, Retention. Each stage needs different content and a different mindset. Track your metrics religiously. Keep your list clean. And most importantly, write like a human being, not a marketing robot.
+
+[00:09:20] Speaker 2: Any final thoughts on, you know, how often to send?
+
+[00:09:28] Speaker 1: Frequency depends on your audience and your content cadence. But as a general rule, during an active launch sequence you can email daily. Outside of launches, 1-2 times per week is usually the sweet spot. Test it with your specific audience — open rates will tell you if you're sending too much.
+
+[00:09:50] Speaker 1: Alright, thanks everyone for joining. Next session we'll be diving into copywriting formulas specifically for email — subject lines, preview text, body copy. See you then.

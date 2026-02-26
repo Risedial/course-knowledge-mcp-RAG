@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course RAG — Content Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>Course RAG</h1>
+    <span class="badge">Content Manager</span>
+  </header>
+
+  <main>
+
+    <!-- ── Ingested Files ── -->
+    <section class="card" id="files-card">
+      <div class="card-header">
+        <h2>Ingested Files</h2>
+        <div style="display:flex;align-items:center;gap:0.5rem;">
+          <span id="file-count">—</span>
+          <button class="btn btn-refresh" id="refresh-btn" title="Refresh file list">
+            &#8635; Refresh
+          </button>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="file-table-wrap">
+          <table id="file-table">
+            <thead>
+              <tr>
+                <th>Filename</th>
+                <th>Module</th>
+                <th style="text-align:right">Chunks</th>
+                <th style="text-align:right">Size</th>
+                <th>Ingested</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="file-tbody">
+              <tr>
+                <td colspan="6">
+                  <div class="state-msg loading">Loading files…</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Chunk Browser (post-MVP) ── -->
+    <section class="card" id="chunk-panel">
+      <div class="card-header">
+        <h2>Chunk Browser</h2>
+        <button class="btn btn-refresh" id="close-chunks-btn">✕ Close</button>
+      </div>
+      <div class="card-body">
+        <div class="chunk-file-label">Showing chunks for: <strong id="chunk-file-name"></strong></div>
+        <div id="chunk-list-container">
+          <div class="state-msg loading">Loading chunks…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Add Content Instructions ── -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Add Content</h2>
+      </div>
+      <div class="card-body">
+
+        <div class="instructions-grid">
+
+          <div class="instruction-step">
+            <div class="step-num">Step 1</div>
+            <h3>Place files in course-files/</h3>
+            <p>Add your markdown (.md) course files to the <code>course-files/</code>
+               directory in the project root. Each file should use ## and ### headings
+               to structure content.</p>
+          </div>
+
+          <div class="instruction-step">
+            <div class="step-num">Step 2</div>
+            <h3>Run the ingest pipeline</h3>
+            <p>Click the button below to chunk, contextualize, embed, and store
+               all markdown files from <code>course-files/</code>.</p>
+            <div class="ingest-section">
+              <div class="ingest-controls">
+                <button class="btn btn-primary" id="ingest-btn">Run Ingest</button>
+                <label class="force-label">
+                  <input type="checkbox" id="force-check">
+                  <span>--force (re-ingest existing files)</span>
+                </label>
+              </div>
+              <pre id="ingest-log" hidden></pre>
+            </div>
+          </div>
+
+          <div class="instruction-step">
+            <div class="step-num">Step 3</div>
+            <h3>Verify ingestion</h3>
+            <p>Refresh the file list above to confirm your files appear with chunk
+               counts. Each file should show the expected number of chunks based on
+               heading structure and content length.</p>
+          </div>
+
+          <div class="instruction-step">
+            <div class="step-num">Step 4</div>
+            <h3>Test in Claude.ai</h3>
+            <p>Open your Claude Project, ask a question about the course material.
+               Claude will automatically call <code>search_course</code> and synthesize
+               a natural answer from the retrieved chunks.</p>
+          </div>
+
+        </div>
+
+        <!-- Drag-and-drop file info display -->
+        <div style="margin-top:1.25rem;">
+          <div id="drop-zone">
+            <div class="drop-icon">&#128196;</div>
+            <div>Drop a .md file here to preview its info</div>
+            <div id="drop-info"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+  <!-- Supabase JS via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1008 @@
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+
+[00:00:00] Speaker 1: Welcome to this session on advanced email automation. Behavioral triggers are the backbone of a high-converting email system. Unlike broadcast emails that go to everyone, triggered emails respond to individual subscriber actions.
+
+[00:00:30] Speaker 2: Can you explain the difference between time-based and behavior-based sequences?
+
+[00:00:42] Speaker 1: Sure. A time-based sequence fires on a fixed schedule — day 1, day 3, day 7 after signup, regardless of what the subscriber does. A behavior-based sequence fires when the subscriber takes a specific action, like clicking a link, visiting a page, or purchasing a product. Behavior-based sequences are more relevant and convert at significantly higher rates.
+
+[00:01:20] Speaker 1: The foundational behavioral triggers every marketer should set up: welcome sequence, browse abandonment, cart abandonment, post-purchase, re-engagement, and VIP identification. Each of these addresses a specific moment in the subscriber journey where timely communication makes a significant difference.
+
+[00:02:00] Speaker 2: Let us focus on the welcome sequence since that is the first thing subscribers experience.
+
+[00:02:12] Speaker 1: The welcome sequence is your most important automated sequence. It sets the tone for the entire relationship. It should start within minutes of signup, not hours. The first email delivers on whatever promise got them to subscribe — the free resource, the discount code, the exclusive content. The second email, sent 24 to 48 hours later, tells your brand story and establishes credibility. The third email addresses the core pain point your product solves. The fourth email provides social proof. The fifth email makes the first offer.
+
+[00:03:05] Speaker 2: That is a very specific structure. Is there flexibility in how long each email should be?
+
+[00:03:18] Speaker 1: Yes, absolutely. Length should match the content complexity and your audience expectations. Technical audiences often prefer shorter, more direct emails. Consumer audiences often respond well to story-heavy, longer emails. The rule of thumb is: as long as it needs to be, and not a word longer. Test both lengths with your specific audience.
+
+[00:04:00] Speaker 1: Segmentation is what takes email marketing from good to great. Instead of one email to everyone, you send targeted emails to subsets of your list based on interests, behaviors, demographics, or purchase history. A subscriber who downloaded your beginner guide should get different emails than someone who downloaded your advanced strategy guide.
+
+[00:04:45] Speaker 2: How granular should segmentation get for a mid-sized list of around 10,000 subscribers?
+
+[00:05:00] Speaker 1: At 10,000 subscribers, you should be running at minimum: engagement-based segments like active in the last 30 days versus inactive, interest-based segments from link clicks and content consumption, purchase history segments, and geographic segments if your product or content is location-relevant. More granular than that requires more sophisticated tooling and more content to create. Start with those four and optimize from there.
+
+[00:05:45] Speaker 1: Deliverability is the unsexy foundation of email marketing. It does not matter how good your emails are if they end up in spam. The basics: use a custom domain, never send from a generic gmail address. Set up SPF, DKIM, and DMARC DNS records for your sending domain. Maintain list hygiene by removing subscribers who have not engaged in the last 90 to 180 days. Avoid spam trigger words in subject lines and preheader text. Keep your complaint rate below 0.1 percent — anything above that and email service providers will start throttling or blocking your sends.
+
+[00:06:30] Speaker 2: How often should you be auditing list health?
+
+[00:06:40] Speaker 1: Monthly at minimum. Look at your open rates by cohort — subscribers who joined in the last 30 days should have higher open rates than older subscribers. If your newest subscribers are already disengaging, that is a sign of a mismatch between your acquisition channel and your email content. If older subscribers are disengaging, it is a sign you need a re-engagement campaign before you start removing them.
+

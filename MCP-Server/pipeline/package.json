@@ -1,0 +1,23 @@
+{
+  "name": "course-rag-pipeline",
+  "version": "1.0.0",
+  "description": "Preprocessing pipeline for course content: chunk, contextualize, embed, store",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "ingest": "npx ts-node src/index.ts ingest",
+    "delete": "npx ts-node src/index.ts delete"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@supabase/supabase-js": "^2.49.4",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "typescript": "^5.7.3",
+    "ts-node": "^10.9.2"
+  }
+}

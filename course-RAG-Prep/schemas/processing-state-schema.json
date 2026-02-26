@@ -1,0 +1,300 @@
+{
+  "_schema_info": {
+    "name": "processing-state-schema",
+    "version": "1.0.0",
+    "description": "Annotated reference schema for processing-state.json. This file documents every field, its type, valid values, and which worker reads/writes it. Workers should cite this file when reading or writing state. The actual runtime file is processing-state.json in the workspace root.",
+    "runtime_file": "processing-state.json",
+    "context_file": "context-summary.md"
+  },
+
+  "schema_version": {
+    "_annotation": "Written by: state-initializer (once, on first run). Read by: STATE-VALIDATOR on every session start to verify compatibility.",
+    "_type": "string",
+    "_example": "1.0.0",
+    "_required": true
+  },
+
+  "system_files": {
+    "_annotation": "Written by: state-initializer. Read by: CEO-ORCHESTRATOR and all workers needing file paths.",
+    "processing_state": {
+      "_annotation": "Path to the state file itself. Always 'processing-state.json'.",
+      "_type": "string",
+      "_example": "processing-state.json"
+    },
+    "context_summary": {
+      "_annotation": "Path to the human-readable orientation file. Always 'context-summary.md'.",
+      "_type": "string",
+      "_example": "context-summary.md"
+    },
+    "processing_log": {
+      "_annotation": "Path to the processing log. Includes course name. Written by session-finalizer (log-writer sub-task).",
+      "_type": "string",
+      "_example": "course-output/{course_name}/processing-log.md"
+    }
+  },
+
+  "course": {
+    "_annotation": "Written by: folder-scanner (name, input_root), state-initializer (finalizes). Read by: all workers that need input/output paths.",
+    "name": {
+      "_annotation": "Exact folder name from PLACE-RAW-COURSE-HERE/. Used in all output paths. Do NOT sanitize — keep spaces and special chars as-is for path construction.",
+      "_type": "string",
+      "_example": "Email Marketing Mastery",
+      "_required": true
+    },
+    "input_root": {
+      "_annotation": "Full path to the course folder inside PLACE-RAW-COURSE-HERE/. Never ends with a slash.",
+      "_type": "string",
+      "_example": "PLACE-RAW-COURSE-HERE/Email Marketing Mastery",
+      "_required": true
+    },
+    "output_root": {
+      "_annotation": "Full path to the output folder. Mirrors input_root structure. Created by structure-analyzer.",
+      "_type": "string",
+      "_example": "course-output/Email Marketing Mastery",
+      "_required": true
+    }
+  },
+
+  "scan_phase": {
+    "_annotation": "Manages state for the SCAN phase (/start). Written by: folder-scanner, structure-analyzer, question-generator, state-initializer. Read by: SCAN-DIRECTOR, PROCESS-DIRECTOR (checks status before processing).",
+    "status": {
+      "_annotation": "PROCESS-DIRECTOR checks this first. If not 'complete', it displays an error and stops.",
+      "_type": "string",
+      "_valid_values": ["pending", "complete"],
+      "_required": true
+    },
+    "completed_at": {
+      "_annotation": "ISO-8601 timestamp written by state-initializer when scan completes.",
+      "_type": "string | null",
+      "_example": "2026-02-26T14:30:00Z"
+    },
+    "module_count": {
+      "_annotation": "Total modules found (including skipped). Written by structure-analyzer.",
+      "_type": "number",
+      "_example": 5
+    },
+    "file_count": {
+      "_annotation": "Total processable files (.md/.txt/.text) across all non-skipped modules. Written by structure-analyzer.",
+      "_type": "number",
+      "_example": 18
+    },
+    "skipped_modules": {
+      "_annotation": "Array of module names that were skipped (empty or binary-only). Written by structure-analyzer.",
+      "_type": "array of strings",
+      "_example": ["module-empty", "module-binary-only"]
+    },
+    "clarifying_answers": {
+      "_annotation": "User answers from scan questions. Written by state-initializer after USER-INPUT-HANDLER parses responses.",
+      "naming_preference": {
+        "_annotation": "How the user wants output files named. Options: 'module_number', 'module_name', 'both'.",
+        "_type": "string | null",
+        "_example": "both"
+      },
+      "question_1": {
+        "_annotation": "User answer to scan question 1 (always: naming preference question).",
+        "_type": "string | null"
+      },
+      "question_2": {
+        "_annotation": "User answer to scan question 2 (always: which modules to skip, if any).",
+        "_type": "string | null"
+      },
+      "question_3": {
+        "_annotation": "User answer to scan question 3 (conditional: binary files or mixed content question).",
+        "_type": "string | null"
+      },
+      "question_4": {
+        "_annotation": "User answer to scan question 4 (conditional: only asked if needed).",
+        "_type": "string | null"
+      }
+    }
+  },
+
+  "modules": {
+    "_annotation": "Array of all modules discovered during SCAN. Written by: structure-analyzer (initial population), state-initializer (skip adjustments from user answers), module-selector (sets in-progress), session-finalizer (marks complete). Read by: all PROCESS workers.",
+    "_type": "array",
+    "_example_item": {
+      "name": {
+        "_annotation": "Exact folder name from the course directory. Used in output paths.",
+        "_type": "string",
+        "_example": "module-03"
+      },
+      "display_name": {
+        "_annotation": "Human-readable name for display. May include topic if derivable from folder name.",
+        "_type": "string",
+        "_example": "Module 03 - Email Funnels"
+      },
+      "input_path": {
+        "_annotation": "Full path to the module's source folder.",
+        "_type": "string",
+        "_example": "PLACE-RAW-COURSE-HERE/Email Marketing Mastery/module-03"
+      },
+      "output_path": {
+        "_annotation": "Full path to the module's output folder. Created by structure-analyzer.",
+        "_type": "string",
+        "_example": "course-output/Email Marketing Mastery/module-03"
+      },
+      "status": {
+        "_annotation": "Lifecycle state. ONLY module-selector sets 'in-progress'. ONLY session-finalizer sets 'complete'.",
+        "_type": "string",
+        "_valid_values": ["pending", "in-progress", "complete", "skipped"]
+      },
+      "file_count": {
+        "_annotation": "Number of processable files (.md/.txt/.text) in this module.",
+        "_type": "number"
+      },
+      "files": {
+        "_annotation": "Array of file objects. Written by structure-analyzer. Read by content-classifier-planner.",
+        "_type": "array",
+        "_example_item": {
+          "name": "lesson-3.txt",
+          "path": "PLACE-RAW-COURSE-HERE/Email Marketing Mastery/module-03/lesson-3.txt",
+          "size_bytes": 45000,
+          "extension": "txt"
+        }
+      },
+      "output_files": {
+        "_annotation": "Array of written output file paths. Populated by session-finalizer (state-updater sub-task).",
+        "_type": "array of strings",
+        "_example": ["course-output/Email Marketing Mastery/module-03/module-03-email-funnel-strategy.md"]
+      },
+      "completed_at": {
+        "_annotation": "ISO-8601 timestamp. Written by session-finalizer.",
+        "_type": "string | null"
+      },
+      "skip_reason": {
+        "_annotation": "Explains why this module was skipped. Written by structure-analyzer or state-initializer.",
+        "_type": "string | null",
+        "_example": "No processable files found (.md/.txt/.text). Folder contains only binary files."
+      }
+    }
+  },
+
+  "current_module": {
+    "_annotation": "Tracks the module currently being processed. Written by: module-selector (start), content-classifier-planner (classification_manifest), transcript-cleaner/content-reformatter (transformation_progress), session-finalizer (clears to null after completion). Read by: all PROCESS workers.",
+    "name": {
+      "_annotation": "Name of the module currently being processed. Set by module-selector, cleared to null by session-finalizer.",
+      "_type": "string | null",
+      "_example": "module-03"
+    },
+    "status": {
+      "_annotation": "Always 'in-progress' while this module is active. Set by module-selector.",
+      "_type": "string | null",
+      "_valid_values": ["in-progress", null]
+    },
+    "classification_manifest": {
+      "_annotation": "Written by content-classifier-planner BEFORE any transformation begins. This is the RESUMPTION ANCHOR — if the session ends mid-transformation, the next session reads this manifest and resumes from the first file where transformation_complete is false. Set to null by session-finalizer after module completion.",
+      "_type": "array | null",
+      "_example": [
+        {
+          "file": "lesson-3.txt",
+          "file_path": "PLACE-RAW-COURSE-HERE/Email Marketing Mastery/module-03/lesson-3.txt",
+          "size_bytes": 45000,
+          "type": "transcript",
+          "_type_valid_values": ["transcript", "structured", "notes", "mixed"],
+          "classification_signals": ["timestamps [00:00] detected", "speaker labels: 'Speaker 1:' detected"],
+          "output_plan": {
+            "output_files": [
+              {
+                "provisional_title": "Email Funnel Strategy Deep Dive",
+                "file_name_draft": "module-03-email-funnel-strategy-transcript.md",
+                "content_source": "lesson-3.txt",
+                "content_type": "transcript",
+                "transformation_worker": "transcript-cleaner",
+                "final_file_name": null,
+                "_annotation_final_file_name": "Populated by session-finalizer file-namer sub-task."
+              }
+            ],
+            "_annotation_mixed_type": "For 'mixed' type files, output_files contains TWO entries — one with content_type='transcript' and transformation_worker='transcript-cleaner', one with content_type='structured' and transformation_worker='content-reformatter'."
+          },
+          "transformation_complete": false,
+          "output_written": false,
+          "final_output_file": null,
+          "_annotation_final_output_file": "Populated by session-finalizer output-writer sub-task."
+        }
+      ]
+    },
+    "transformation_progress": {
+      "_annotation": "Written by content-classifier-planner (initial counts), transcript-cleaner/content-reformatter (increments). Read by PROCESS-DIRECTOR to track loop position.",
+      "files_classified": {
+        "_type": "number",
+        "_annotation": "Count of files where classification is complete. Set by content-classifier-planner."
+      },
+      "files_total": {
+        "_type": "number",
+        "_annotation": "Total files to process in this module. Set by content-classifier-planner."
+      },
+      "files_transformed": {
+        "_type": "number",
+        "_annotation": "Count of files where transformation is complete. Incremented by transcript-cleaner / content-reformatter."
+      },
+      "current_file": {
+        "_type": "string | null",
+        "_annotation": "File name currently being transformed. Updated by transformation workers."
+      },
+      "current_worker": {
+        "_type": "string | null",
+        "_annotation": "Name of the transformation worker currently active.",
+        "_example": "transcript-cleaner"
+      }
+    },
+    "large_file_progress": {
+      "_annotation": "Only created when a file exceeds 100KB (FR-026). Written by content-classifier-planner (setup), transcript-cleaner (updates chars_processed). Cleared to null by session-finalizer after module completion.",
+      "_type": "object | null",
+      "_example": {
+        "file_path": "PLACE-RAW-COURSE-HERE/Email Marketing Mastery/module-04/big-transcript.txt",
+        "total_estimated_chars": 150000,
+        "chars_processed": 60000,
+        "last_heading_written": "## Email Sequence Strategy",
+        "output_file_partial": "course-output/Email Marketing Mastery/module-04/module-04-big-transcript-part1.md",
+        "is_continuation": true,
+        "_annotation_is_continuation": "When true: CEO-ORCHESTRATOR displays DO NOT CLEAR CHAT banner. PROCESS-DIRECTOR skips module-selector and classifier-planner, goes directly to transcript-cleaner with offset.",
+        "segment_number": 1,
+        "segments_written": [
+          "course-output/Email Marketing Mastery/module-04/module-04-big-transcript-part1.md"
+        ]
+      }
+    }
+  },
+
+  "user_input": {
+    "_annotation": "Manages the user input pause flow. Written by: question-generator (sets pending=true), USER-INPUT-HANDLER (clears after processing), module-selector reprocess prompt (sets pending for reprocess confirmation). Read by: CEO-ORCHESTRATOR (detects pending input), USER-INPUT-HANDLER.",
+    "pending": {
+      "_annotation": "When true, the session MUST display DO NOT CLEAR CHAT banner. CEO-ORCHESTRATOR checks this on every session start.",
+      "_type": "boolean",
+      "_required": true
+    },
+    "type": {
+      "_annotation": "Tells USER-INPUT-HANDLER how to parse the user's response.",
+      "_type": "string | null",
+      "_valid_values": ["scan-questions", "reprocess-approval", null]
+    },
+    "questions_asked": {
+      "_annotation": "The full text of questions displayed to the user. Stored so USER-INPUT-HANDLER has context when parsing answers.",
+      "_type": "string | null"
+    },
+    "context_message": {
+      "_annotation": "Optional additional context for the user input handler.",
+      "_type": "string | null"
+    }
+  },
+
+  "completion": {
+    "_annotation": "Tracks overall processing progress. Written by session-finalizer (state-updater sub-task). Read by: module-selector (detects all-complete), session-finalizer (banner logic), CEO-ORCHESTRATOR (final completion flow).",
+    "all_complete": {
+      "_annotation": "Set to true by session-finalizer when completed_modules >= total_modules. Triggers final completion flow in CEO-ORCHESTRATOR.",
+      "_type": "boolean"
+    },
+    "completed_modules": {
+      "_annotation": "Count of modules with status='complete'. Incremented by session-finalizer after each module.",
+      "_type": "number"
+    },
+    "total_modules": {
+      "_annotation": "Total non-skipped modules. Written by state-initializer from scan data.",
+      "_type": "number"
+    },
+    "reprocess_prompt_shown": {
+      "_annotation": "Set to true after the final completion banner and reprocess prompt are displayed. Prevents showing the reprocess prompt twice.",
+      "_type": "boolean"
+    }
+  }
+}

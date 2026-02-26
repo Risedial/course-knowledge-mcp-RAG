@@ -1,0 +1,457 @@
+/* ============================================================
+   styles.css — Claude MCP Hybrid RAG Connector
+   Content Management Dashboard
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  background: #f5f5f7;
+  color: #1d1d1f;
+  min-height: 100vh;
+}
+
+/* ── Layout ── */
+
+.app-header {
+  background: #1d1d1f;
+  color: #f5f5f7;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-header h1 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.app-header .badge {
+  font-size: 0.7rem;
+  background: #3a86ff;
+  color: #fff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Cards ── */
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 1rem 1.25rem 0.75rem;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-header h2 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+/* ── File Table ── */
+
+.file-table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+thead th {
+  text-align: left;
+  font-weight: 600;
+  color: #6e6e73;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+tbody tr {
+  border-bottom: 1px solid #f5f5f7;
+  transition: background 0.1s;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: #fafafa;
+}
+
+tbody td {
+  padding: 0.65rem 0.75rem;
+  vertical-align: middle;
+}
+
+td.filename {
+  font-weight: 500;
+  color: #1d1d1f;
+  word-break: break-all;
+}
+
+td.module {
+  color: #6e6e73;
+}
+
+td.chunk-count {
+  color: #3a86ff;
+  font-weight: 500;
+  text-align: right;
+}
+
+td.file-size {
+  color: #6e6e73;
+  text-align: right;
+}
+
+td.date {
+  color: #6e6e73;
+  white-space: nowrap;
+}
+
+td.actions {
+  text-align: right;
+}
+
+/* ── Buttons ── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 7px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  background: #fff1f0;
+  color: #d00;
+  border: 1px solid #fdd;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #fdd;
+}
+
+.btn-refresh {
+  background: #f0f0f0;
+  color: #1d1d1f;
+}
+
+.btn-refresh:hover:not(:disabled) {
+  background: #e5e5e5;
+}
+
+/* ── States ── */
+
+.state-msg {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+
+.state-msg.loading {
+  color: #6e6e73;
+}
+
+.state-msg.empty {
+  color: #6e6e73;
+}
+
+.state-msg.error {
+  color: #d00;
+}
+
+/* ── File count badge ── */
+
+#file-count {
+  font-size: 0.8rem;
+  background: #f0f0f0;
+  color: #6e6e73;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-weight: 500;
+  min-width: 1.5rem;
+  text-align: center;
+}
+
+/* ── Instructions / Upload section ── */
+
+.instructions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .instructions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.instruction-step {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.instruction-step .step-num {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #3a86ff;
+  margin-bottom: 0.35rem;
+}
+
+.instruction-step h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.instruction-step p {
+  font-size: 0.8rem;
+  color: #6e6e73;
+  line-height: 1.5;
+}
+
+.code-block {
+  background: #1d1d1f;
+  color: #e8e8e8;
+  border-radius: 7px;
+  padding: 0.6rem 0.9rem;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.78rem;
+  margin-top: 0.5rem;
+  overflow-x: auto;
+  white-space: nowrap;
+  line-height: 1.6;
+}
+
+/* ── Drop zone ── */
+
+#drop-zone {
+  border: 2px dashed #d0d0d0;
+  border-radius: 10px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: #6e6e73;
+  font-size: 0.85rem;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+#drop-zone.drag-over {
+  border-color: #3a86ff;
+  background: #f0f6ff;
+  color: #1d1d1f;
+}
+
+#drop-zone .drop-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+}
+
+#drop-info {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  color: #3a86ff;
+  font-weight: 500;
+  min-height: 1.2em;
+}
+
+/* ── Chunk browser ── */
+
+#chunk-panel {
+  display: none;
+}
+
+#chunk-panel.visible {
+  display: block;
+}
+
+.chunk-file-label {
+  font-size: 0.8rem;
+  color: #6e6e73;
+  margin-bottom: 0.75rem;
+}
+
+.chunk-file-label strong {
+  color: #1d1d1f;
+}
+
+.chunk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chunk-item {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+
+.chunk-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.35rem;
+}
+
+.chunk-item-heading {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.chunk-item-meta {
+  font-size: 0.75rem;
+  color: #6e6e73;
+}
+
+.chunk-item-preview {
+  font-size: 0.78rem;
+  color: #6e6e73;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ── Toast notification ── */
+
+#toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: #1d1d1f;
+  color: #fff;
+  padding: 0.65rem 1.1rem;
+  border-radius: 9px;
+  font-size: 0.85rem;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+  z-index: 100;
+  max-width: 300px;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#toast.toast-error {
+  background: #d00;
+}
+
+/* ── Ingest section (Step 2 button + log) ── */
+
+.ingest-section {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.ingest-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: #3a86ff;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.btn-primary:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.force-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  color: #6e6e73;
+  cursor: pointer;
+  user-select: none;
+}
+
+.force-label input[type="checkbox"] {
+  margin: 0;
+  cursor: pointer;
+}
+
+#ingest-log {
+  background: #1d1d1f;
+  color: #e8e8e8;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  padding: 0.75rem 1rem;
+  border-radius: 7px;
+  max-height: 200px;
+  overflow-y: auto;
+  overflow-x: auto;
+  white-space: pre;
+  word-break: normal;
+  scroll-behavior: smooth;
+}
